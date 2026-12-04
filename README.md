@@ -120,6 +120,12 @@ This work is distributed for educational purposes and without any profit motive.
 
 ------------------
 
+## 🏆 Credits
+
+This work relies on the following technologies and libraries: 
+
+ - [Microsoft Visual Studio SDK](https://learn.microsoft.com/en-us/visualstudio/extensibility/visual-studio-sdk) — provides the extensibility APIs used by this extension.
+
 ## ⚠️ Disclaimer
 
 This software and its associated repository are provided strictly on an "as is" basis, without warranties of any kind, whether express or implied. This includes, but is not limited to, any implied warranties of merchantability, reliability, or fitness for a particular purpose.
